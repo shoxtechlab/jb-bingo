@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07529a">
+  <title>しまなみ BINGO | 瀬戸内ブリッジルーレット</title>
+  <meta name="description" content="瀬戸内の橋をモチーフにした、無料で遊べるビンゴマシーン。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="しまなみBINGO トップ">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><b>しまなみ</b><small>BRIDGE BINGO</small></span>
+    </a>
+    <button class="header-action" id="fullscreenTop" type="button" aria-label="全画面表示">
+      <span aria-hidden="true">⛶</span><span class="header-action-label">全画面表示</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="gameTitle">
+      <div class="sky-glow"></div>
+      <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+      <div class="bridge" aria-hidden="true">
+        <div class="cable cable-left"></div><div class="cable cable-right"></div>
+        <div class="tower tower-left"><i></i></div><div class="tower tower-right"><i></i></div>
+        <div class="deck"></div>
+      </div>
+
+      <div class="game-shell">
+        <div class="route-label"><span>ROUTE</span> SETOUCHI</div>
+        <p class="eyebrow">海をわたる、運だめし。</p>
+        <h1 id="gameTitle"><span>BRIDGE</span> BINGO</h1>
+        <p class="subtitle">瀬戸内ブリッジ・ルーレット</p>
+
+        <div class="display-switch" role="group" aria-label="数字の表示スタイル">
+          <button class="active" type="button" data-display="expressway">路線番号</button>
+          <button type="button" data-display="route">国道</button>
+          <button type="button" data-display="led">情報LED</button>
+        </div>
+        <div class="number-stage expressway-display" id="numberStage" aria-live="polite" aria-atomic="true">
+          <span class="number-label" id="numberLabel">NEXT NUMBER</span>
+          <div class="sign-face"><span class="route-prefix" id="routePrefix">E</span><strong id="currentNumber">?</strong></div>
+          <span class="status" id="statusText">準備OK！</span>
+        </div>
+
+        <button class="start-button" id="startButton" type="button">
+          <span class="button-icon" aria-hidden="true">▶</span>
+          <span id="buttonText">スタート</span>
+          <small>ENTER KEY</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="history-section" aria-labelledby="historyTitle">
+      <div class="section-heading">
+        <div><span class="section-kicker">PASSED POINTS</span><h2 id="historyTitle">出た数字</h2></div>
+        <p id="drawCount">0 / 75</p>
+      </div>
+      <div class="history-empty" id="historyEmpty">
+        <span aria-hidden="true">○</span>
+        <p>抽選された数字がここに並びます</p>
+      </div>
+      <ol class="number-history" id="numberHistory" aria-label="抽選済み番号"></ol>
+    </section>
+
+    <section class="controls-section" aria-labelledby="controlTitle">
+      <span class="section-kicker">CONTROL</span><h2 id="controlTitle">ビンゴの操作</h2>
+      <div class="control-grid">
+        <button id="fullscreenButton" class="control-button" type="button"><span aria-hidden="true">⛶</span><b>全画面モード</b><small>大きな画面で楽しむ</small></button>
+        <button id="resetButton" class="control-button danger" type="button"><span aria-hidden="true">↻</span><b>リセット</b><small>はじめから遊ぶ</small></button>
+      </div>
+      <div class="guide">
+        <h3>遊び方</h3>
+        <ol>
+          <li><span>1</span><p><b>スタート</b>ボタンで数字が走り出します。</p></li>
+          <li><span>2</span><p>もう一度押すと数字が決定します。</p></li>
+          <li><span>3</span><p>Enterキーでもスタート／ストップできます。</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer><span class="footer-bridge" aria-hidden="true"></span><p>SHIMANAMI BRIDGE BINGO</p><small>瀬戸内の景色をモチーフにした非公式のオリジナルツールです。</small></footer>
+
+  <dialog id="resetDialog">
+    <form method="dialog">
+      <span class="dialog-icon" aria-hidden="true">↻</span>
+      <h2>はじめから遊びますか？</h2>
+      <p>これまでに出た数字はすべて消去されます。</p>
+      <div><button value="cancel">キャンセル</button><button value="confirm" class="confirm-reset">リセット</button></div>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
