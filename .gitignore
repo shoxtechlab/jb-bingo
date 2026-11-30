@@ -1,3 +1,15 @@
 site-package.zip
 .openai/
 dist/
+route-assets/edge-*/
+route-assets/tiles/
+route-assets/national/*.html
+route-assets/national/*.png
+route-assets/*.pdf
+route-assets/*.txt
+route-assets/*-preview.png
+route-assets/*-sample.png
+route-assets/*-map.png
+route-assets/*-map.svg
+route-assets/*-leaflet.html
+route-assets/*-leaflet.png

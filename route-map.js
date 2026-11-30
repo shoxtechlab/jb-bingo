@@ -3,6 +3,7 @@
   const plot = document.querySelector('#routePlot');
   const state = document.querySelector('#mapState');
   const type = document.querySelector('#typeLabel');
+  const mapBox = document.querySelector('.route-map');
   if (!info || !plot || !state || !type) return;
   let requestId = 0;
   const cache = new Map();
@@ -41,6 +42,16 @@
     const number = match?.[1] || document.querySelector('#routeName')?.textContent.match(/\d+/)?.[0];
     const ref = type.textContent.includes('EXPRESSWAY') ? `E${number}` : number;
     if (!ref) return;
+    let staticImage = mapBox.querySelector('.static-route-image');
+    if (!type.textContent.includes('EXPRESSWAY')) {
+      requestId++;
+      if (!staticImage) { staticImage = document.createElement('img'); staticImage.className = 'static-route-image'; mapBox.append(staticImage); }
+      staticImage.src = `route-assets/national-final/${number}.png`;
+      staticImage.alt = `国道${number}号の路線地図`;
+      plot.hidden = true; state.hidden = true;
+      return;
+    }
+    staticImage?.remove(); plot.hidden = false;
     const current = ++requestId;
     plot.replaceChildren();
     state.hidden = false;

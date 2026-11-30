@@ -5,3 +5,4 @@
 #mapState{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:var(--muted);font-size:.78rem}
 #mapState[hidden]{display:none}
 .osm-credit{position:absolute;right:7px;bottom:4px!important;padding:2px 4px;background:rgba(255,255,255,.82);font-size:.6rem!important;font-weight:600!important;color:#536a75!important;text-decoration:none}
+.static-route-image{display:block;width:100%;height:auto;position:relative;z-index:3}.route-map:has(.static-route-image){background:transparent;border:0;overflow:visible}.route-map:has(.static-route-image) .osm-credit{display:none}

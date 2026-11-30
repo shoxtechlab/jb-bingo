@@ -1,0 +1,350 @@
+{
+  "1": {
+    "from": "東京都中央区",
+    "to": "大阪市",
+    "lengthKm": 764.6,
+    "relationId": 32989
+  },
+  "2": {
+    "from": "大阪市",
+    "to": "北九州市",
+    "lengthKm": 690.4,
+    "relationId": 2064722
+  },
+  "3": {
+    "from": "北九州市",
+    "to": "鹿児島市",
+    "lengthKm": 532.7,
+    "relationId": 2061678
+  },
+  "4": {
+    "from": "東京都中央区",
+    "to": "青森市",
+    "lengthKm": 838.7,
+    "relationId": 416684
+  },
+  "5": {
+    "from": "函館市",
+    "to": "札幌市",
+    "lengthKm": 301,
+    "relationId": 33009
+  },
+  "6": {
+    "from": "東京都中央区",
+    "to": "仙台市",
+    "lengthKm": 412.2,
+    "relationId": 1521225
+  },
+  "7": {
+    "from": "新潟市",
+    "to": "青森市",
+    "lengthKm": 585.9,
+    "relationId": 2069116
+  },
+  "8": {
+    "from": "新潟市",
+    "to": "京都市",
+    "lengthKm": 601.67,
+    "relationId": 8589620
+  },
+  "9": {
+    "from": "京都市",
+    "to": "下関市",
+    "lengthKm": 833.1,
+    "relationId": 2076294
+  },
+  "10": {
+    "from": "北九州市",
+    "to": "鹿児島市",
+    "lengthKm": 555.5,
+    "relationId": 2082723
+  },
+  "11": {
+    "from": "徳島市",
+    "to": "松山市",
+    "lengthKm": 263,
+    "relationId": 12579
+  },
+  "12": {
+    "from": "札幌市",
+    "to": "旭川市",
+    "lengthKm": 156.8,
+    "relationId": 2097432
+  },
+  "13": {
+    "from": "福島市",
+    "to": "秋田市",
+    "lengthKm": 395.3,
+    "relationId": 2098597
+  },
+  "14": {
+    "from": "東京都中央区",
+    "to": "千葉市",
+    "lengthKm": 65,
+    "relationId": 2098903
+  },
+  "15": {
+    "from": "東京都中央区",
+    "to": "横浜市",
+    "lengthKm": 29.6,
+    "relationId": 2107249
+  },
+  "16": {
+    "from": "横浜市",
+    "to": "横浜市",
+    "lengthKm": 348.4,
+    "relationId": 18187
+  },
+  "17": {
+    "from": "東京都中央区",
+    "to": "新潟市",
+    "lengthKm": 466.1,
+    "relationId": 2150021
+  },
+  "18": {
+    "from": "高崎市",
+    "to": "上越市",
+    "lengthKm": 233.2,
+    "relationId": 964698
+  },
+  "19": {
+    "from": "名古屋市",
+    "to": "長野市",
+    "lengthKm": 272.7,
+    "relationId": 964699
+  },
+  "20": {
+    "from": "東京都中央区",
+    "to": "塩尻市",
+    "lengthKm": 231.9,
+    "relationId": 21087
+  },
+  "21": {
+    "from": "瑞浪市",
+    "to": "米原市",
+    "lengthKm": 114.7,
+    "relationId": 905615
+  },
+  "22": {
+    "from": "名古屋市",
+    "to": "岐阜市",
+    "lengthKm": 37,
+    "relationId": 2191283
+  },
+  "23": {
+    "from": "豊橋市",
+    "to": "伊勢市",
+    "lengthKm": 247.5,
+    "relationId": 8549439
+  },
+  "24": {
+    "from": "京都市",
+    "to": "和歌山市",
+    "lengthKm": 235.6,
+    "relationId": 2281186
+  },
+  "25": {
+    "from": "四日市市",
+    "to": "大阪市",
+    "lengthKm": 230.8,
+    "relationId": 1247317
+  },
+  "26": {
+    "from": "大阪市",
+    "to": "和歌山市",
+    "lengthKm": 71.5,
+    "relationId": 2283740
+  },
+  "27": {
+    "from": "敦賀市",
+    "to": "丹波町",
+    "lengthKm": 136.2,
+    "relationId": 2578411
+  },
+  "28": {
+    "from": "神戸市",
+    "to": "徳島市",
+    "lengthKm": 200.9,
+    "relationId": 12592
+  },
+  "29": {
+    "from": "姫路市",
+    "to": "鳥取市",
+    "lengthKm": 118.9,
+    "relationId": 2773842
+  },
+  "30": {
+    "from": "岡山市",
+    "to": "高松市",
+    "lengthKm": 97.4,
+    "relationId": 59477
+  },
+  "31": {
+    "from": "海田町",
+    "to": "呉市",
+    "lengthKm": 35.5,
+    "relationId": 1957766
+  },
+  "32": {
+    "from": "高松市",
+    "to": "高知市",
+    "lengthKm": 136.7,
+    "relationId": 12585
+  },
+  "33": {
+    "from": "高知市",
+    "to": "松山市",
+    "lengthKm": 130.5,
+    "relationId": 149017
+  },
+  "34": {
+    "from": "鳥栖市",
+    "to": "長崎市",
+    "lengthKm": 150.7,
+    "relationId": 2829210
+  },
+  "35": {
+    "from": "武雄市",
+    "to": "佐世保市",
+    "lengthKm": 35.3,
+    "relationId": 2829437
+  },
+  "36": {
+    "from": "札幌市",
+    "to": "室蘭市",
+    "lengthKm": 133.8,
+    "relationId": 130867
+  },
+  "37": {
+    "from": "長万部町",
+    "to": "室蘭市",
+    "lengthKm": 84.3,
+    "relationId": 33017
+  },
+  "38": {
+    "from": "滝川市",
+    "to": "釧路市",
+    "lengthKm": 323.3,
+    "relationId": 2863336
+  },
+  "39": {
+    "from": "旭川市",
+    "to": "網走市",
+    "lengthKm": 235,
+    "relationId": 2864639
+  },
+  "40": {
+    "from": "旭川市",
+    "to": "稚内市",
+    "lengthKm": 300.3,
+    "relationId": 2865301
+  },
+  "41": {
+    "from": "名古屋市",
+    "to": "富山市",
+    "lengthKm": 246.4,
+    "relationId": 31351
+  },
+  "42": {
+    "from": "浜松市",
+    "to": "和歌山市",
+    "lengthKm": 531.4,
+    "relationId": 2877152
+  },
+  "43": {
+    "from": "大阪市",
+    "to": "神戸市",
+    "lengthKm": 30,
+    "relationId": 2878993
+  },
+  "44": {
+    "from": "釧路市",
+    "to": "根室市",
+    "lengthKm": 137.7,
+    "relationId": 2885462
+  },
+  "45": {
+    "from": "仙台市",
+    "to": "青森市",
+    "lengthKm": 870.8,
+    "relationId": 2887904
+  },
+  "46": {
+    "from": "盛岡市",
+    "to": "秋田市",
+    "lengthKm": 101.3,
+    "relationId": 443923
+  },
+  "47": {
+    "from": "仙台市",
+    "to": "酒田市",
+    "lengthKm": 194.1,
+    "relationId": 2938281
+  },
+  "48": {
+    "from": "仙台市",
+    "to": "山形市",
+    "lengthKm": 75.9,
+    "relationId": 2938900
+  },
+  "49": {
+    "from": "いわき市",
+    "to": "新潟市",
+    "lengthKm": 253.4,
+    "relationId": 2939533
+  },
+  "50": {
+    "from": "前橋市",
+    "to": "水戸市",
+    "lengthKm": 155.2,
+    "relationId": 2954632
+  },
+  "51": {
+    "from": "千葉市",
+    "to": "水戸市",
+    "lengthKm": 127.6,
+    "relationId": 6903690
+  },
+  "52": {
+    "from": "静岡市清水区",
+    "to": "甲府市",
+    "lengthKm": 96.2,
+    "relationId": 2957016
+  },
+  "53": {
+    "from": "岡山市",
+    "to": "鳥取市",
+    "lengthKm": 146.6,
+    "relationId": 2957132
+  },
+  "54": {
+    "from": "広島市",
+    "to": "松江市",
+    "lengthKm": 171.5,
+    "relationId": 2957976
+  },
+  "55": {
+    "from": "徳島市",
+    "to": "高知市",
+    "lengthKm": 246.2,
+    "relationId": 12583
+  },
+  "56": {
+    "from": "高知市",
+    "to": "松山市",
+    "lengthKm": 353.5,
+    "relationId": 12584
+  },
+  "57": {
+    "from": "大分市",
+    "to": "長崎市",
+    "lengthKm": 296.7,
+    "relationId": 2971983
+  },
+  "58": {
+    "from": "鹿児島市",
+    "to": "那覇市",
+    "lengthKm": 881.9,
+    "relationId": 2972065
+  }
+}

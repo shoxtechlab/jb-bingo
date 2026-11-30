@@ -1,0 +1,21 @@
+import fs from 'node:fs/promises';
+
+const relationId=process.argv[2]||'12592';
+const slug=process.argv[3]||'28';
+const query=`[out:json][timeout:30];relation(${relationId});out geom;`;
+const response=await fetch(`https://overpass.private.coffee/api/interpreter?data=${encodeURIComponent(query)}`);
+if(!response.ok)throw new Error(`Overpass ${response.status}`);
+const data=await response.json(),relation=data.elements[0];
+const coordinates=relation.members.filter(m=>m.type==='way'&&m.geometry?.length>1).map(m=>m.geometry.map(p=>[p.lon,p.lat]));
+const meta=JSON.parse(await fs.readFile('route-assets/routes.json','utf8'));
+const rawFrom=relation.tags?.from,rawTo=relation.tags?.to;
+const from=(!rawFrom||rawFrom==='起点')?(meta[slug]?.from||'起点'):rawFrom;
+const to=(!rawTo||rawTo==='終点')?(meta[slug]?.to||'終点'):rawTo;
+const geojson={type:'FeatureCollection',features:coordinates.map(line=>({type:'Feature',properties:{},geometry:{type:'LineString',coordinates:line}}))};
+const knownPoints={28:{from:[34.684,135.182],to:[34.070,134.554]}};
+const geocode=async name=>{const r=await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&countrycodes=jp&q=${encodeURIComponent(name)}`,{headers:{'User-Agent':'jb-bingo-route-generator/1.0'}});const j=await r.json();return j[0]?[Number(j[0].lat),Number(j[0].lon)]:null};
+const fromPoint=knownPoints[slug]?.from||await geocode(from);if(!knownPoints[slug])await new Promise(r=>setTimeout(r,1100));const toPoint=knownPoints[slug]?.to||await geocode(to);
+const length=meta[slug]?.lengthKm||'';
+const html=`<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><style>*{box-sizing:border-box}html,body{margin:0;width:700px;height:520px;overflow:hidden;font-family:Meiryo,'Noto Sans JP',sans-serif;background:#fff}#map{width:700px;height:430px}.leaflet-control-attribution{font-weight:700!important;font-size:11px!important}.info{height:90px;padding:15px 24px;background:#fff;color:#17313d}.route{font-size:20px;font-weight:900}.length{margin-top:7px;font-size:16px;font-weight:800;color:#536a75}.pin{width:22px;height:22px;border:4px solid white;border-radius:50%;box-shadow:0 2px 7px #0007}.start{background:#0865b7}.end{background:#e7473c}.leaflet-tooltip{font-family:Meiryo,'Noto Sans JP',sans-serif;font-weight:900;font-size:13px;border:0;border-radius:6px;box-shadow:0 2px 8px #0003}</style></head><body><div id="map"></div><div class="info"><div class="route">${from} → ${to}</div><div class="length">総延長 ${length} km</div></div><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script>const map=L.map('map',{zoomControl:false,attributionControl:true,preferCanvas:true});L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors / ODbL'}).addTo(map);const data=${JSON.stringify(geojson)};const route=L.geoJSON(data,{style:{color:'#fff',weight:10,opacity:.95,lineCap:'round',lineJoin:'round'}}).addTo(map);L.geoJSON(data,{style:{color:'#0865b7',weight:5,opacity:1,lineCap:'round',lineJoin:'round'}}).addTo(map);map.fitBounds(route.getBounds(),{padding:[45,45]});const icon=kind=>L.divIcon({className:'',html:'<div class="pin '+kind+'"></div>',iconSize:[22,22],iconAnchor:[11,11]});${fromPoint?`L.marker(${JSON.stringify(fromPoint)},{icon:icon('start')}).addTo(map).bindTooltip(${JSON.stringify(from)},{permanent:true,direction:'right'});`:''}${toPoint?`L.marker(${JSON.stringify(toPoint)},{icon:icon('end')}).addTo(map).bindTooltip(${JSON.stringify(to)},{permanent:true,direction:'left'});`:''}map.whenReady(()=>setTimeout(()=>document.body.dataset.ready='true',2500));</script></body></html>`;
+await fs.writeFile(`route-assets/${slug}-leaflet.html`,html);
+console.log(JSON.stringify({from,to,fromPoint,toPoint,length,features:coordinates.length}));
