@@ -1,5 +1,6 @@
 .route-map{grid-column:1/-1;position:relative;min-height:166px;margin-top:10px;border-radius:8px;background:#eef4f6;border:1px solid rgba(23,49,61,.12);overflow:hidden}
 .route-plot{display:block;width:100%;height:150px;margin:0;padding:6px}
+.route-plot[hidden],.static-route-image[hidden]{display:none}
 .actual-route-line{fill:none;stroke:var(--blue);stroke-width:3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .endpoint-pin circle{fill:#fff;stroke:var(--blue);stroke-width:4;vector-effect:non-scaling-stroke}.endpoint-pin.end circle{fill:var(--blue);stroke:#fff}.endpoint-pin text{fill:var(--ink);font-size:11px;font-weight:900;paint-order:stroke;stroke:#eef4f6;stroke-width:4px;stroke-linejoin:round}
 #mapState{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:var(--muted);font-size:.78rem}
