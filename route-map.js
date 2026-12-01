@@ -24,7 +24,7 @@
     const national = /^国道(\d+)号$/.exec(document.querySelector('#routeName').textContent)?.[1];
     if (!expressway && !national) return;
     const filename = expressway ? `expressway-model/${expressway}` : `national-final/${national}`;
-    const src = `route-assets/${filename}.png`;
+    const src = `route-assets/${filename}.png${expressway ? '?v=opaque-tiles' : ''}`;
     if (mapImage.getAttribute('src') === src) return;
     mapImage.alt = expressway ? `${expressway}の路線地図` : `国道${national}号の路線地図`;
     state.hidden = true;
