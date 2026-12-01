@@ -1,16 +1,9 @@
 (() => {
   const info = document.querySelector('#routeInfo');
   const type = document.querySelector('#typeLabel');
-  const mapBox = document.querySelector('.route-map');
-  const plot = document.querySelector('#routePlot');
+  const mapImage = document.querySelector('.static-route-image');
   const state = document.querySelector('#mapState');
-  if (!info || !type || !mapBox || !plot || !state) return;
-
-  const mapImage = document.createElement('img');
-  mapImage.className = 'static-route-image';
-  mapImage.hidden = true;
-  mapBox.append(mapImage);
-  plot.hidden = true;
+  if (!info || !type || !mapImage || !state) return;
 
   mapImage.addEventListener('error', () => {
     mapImage.hidden = true;
